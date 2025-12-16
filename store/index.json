@@ -900,4 +900,15 @@
     	"feat": "Inception",
     	"invert": true
   }
+		{ "name": "Usairim Web Tech Store", 
+		"icon": "https://usairimkamal786.github.io/my-logo.png", 
+		"type": "app", 
+		"data": {
+			"type": "IFrame", 
+			"url": "https://usairimkamal786.github.io/",
+			"gallery": [ "https://usairimkamal786.github.io/my-logo.png" ], 
+			"desc": "Usairim Web Tech Games\nPlay. Explore. A universe of gaming starts here.", 
+			"feat": "• A playable web-based game hub..", 
+			"invert": true 
+		} 
 }]
